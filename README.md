@@ -7,6 +7,8 @@
 <p align="center">A curated visual showcase of production websites and digital experiences.</p>
 
 <p align="center">
+  <a href="https://g4briels4kamot0.github.io/arca-selected-projects-showcase/"><strong>View the live showcase</strong></a>
+  ·
   <a href="https://arca.tec.br/"><img alt="Arca Technology" src="https://img.shields.io/badge/ARCA_TECHNOLOGY-033169?style=for-the-badge&logoColor=white" /></a>
   <a href="mailto:gabriel@atmos.cloud"><img alt="Contact" src="https://img.shields.io/badge/CONTACT-161b22?style=for-the-badge&logoColor=white" /></a>
 </p>
