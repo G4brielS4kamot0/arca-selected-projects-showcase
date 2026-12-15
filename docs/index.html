@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Selected websites and digital experiences developed by Arca Technology.">
+  <meta name="theme-color" content="#0d1117">
+  <title>Selected Projects — Arca Technology</title>
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="stylesheet" href="styles.css?v=3">
+  <script src="app.js?v=5" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#projects">Skip to projects</a>
+
+  <header class="site-header" data-header>
+    <a class="brand" href="#top" aria-label="Arca Technology — home">
+      <img src="assets/branding/arca-logo.png" alt="" width="650" height="413">
+      <span><strong>ARCA</strong> TECHNOLOGY</span>
+    </a>
+    <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav" data-menu>
+      <span class="sr-only">Open navigation</span>
+      <span></span><span></span>
+    </button>
+    <nav id="site-nav" class="site-nav" aria-label="Primary navigation">
+      <a href="#projects">Projects</a>
+      <a href="#studio">Studio</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy reveal">
+        <h1 id="hero-title">Digital products,<br><span class="hero-line">engineered with purpose.</span></h1>
+        <p>Selected websites and digital experiences developed by Arca Technology.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">Explore projects <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14M14 7l5 5-5 5"/></svg></a>
+          <a class="button button-secondary" href="https://arca.tec.br/" target="_blank" rel="noopener noreferrer">Visit Arca Technology <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14M14 7l5 5-5 5"/></svg></a>
+        </div>
+      </div>
+      <div class="hero-brand-panel reveal" aria-label="Arca Technology project showcase">
+        <span class="hero-brand-grid" aria-hidden="true"></span>
+        <img src="assets/branding/arca-logo.png" alt="Arca Technology" width="650" height="413">
+        <div>
+          <strong>Selected Project Showcase</strong>
+          <span>Digital experiences · 2026</span>
+        </div>
+      </div>
+      <a class="scroll-cue" href="#projects" aria-label="Continue to selected projects"><span></span></a>
+    </section>
+
+    <section id="projects" class="projects-section" aria-labelledby="projects-title">
+      <div class="section-heading reveal">
+        <h2 id="projects-title">Selected projects</h2>
+        <div class="filters" role="group" aria-label="Filter projects">
+          <button class="is-active" type="button" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" data-filter="institutional" aria-pressed="false">Institutional</button>
+          <button type="button" data-filter="commerce" aria-pressed="false">Commerce</button>
+          <button type="button" data-filter="digital" aria-pressed="false">Digital Experience</button>
+        </div>
+      </div>
+      <div class="project-list" data-project-list></div>
+    </section>
+
+    <section id="studio" class="studio-section reveal" aria-labelledby="studio-title">
+      <div class="studio-copy">
+        <h2 id="studio-title">Built with precision.<br>Presented with restraint.</h2>
+        <p>Every project is shown as a visual case study. Proprietary source code, infrastructure details and confidential client information remain private.</p>
+        <div class="studio-actions">
+          <a class="button button-primary" href="mailto:gabriel@atmos.cloud?subject=Project%20inquiry">Start a project <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14M14 7l5 5-5 5"/></svg></a>
+          <a class="text-link" href="https://arca.tec.br/" target="_blank" rel="noopener noreferrer">arca.tec.br <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+        </div>
+      </div>
+      <div class="arca-word" aria-hidden="true">ARCA</div>
+    </section>
+  </main>
+
+  <footer id="contact" class="site-footer">
+    <a class="mail-link" href="mailto:gabriel@atmos.cloud">
+      <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 5h18v14H3zM3 6l9 7 9-7"/></svg>
+      gabriel@atmos.cloud
+    </a>
+    <div class="footer-row">
+      <nav aria-label="Footer navigation">
+        <a href="https://github.com/G4brielS4kamot0" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://arca.tec.br/" target="_blank" rel="noopener noreferrer">Arca Technology</a>
+      </nav>
+      <p class="signature">Veni Vidi Vici</p>
+      <p>© 2026 Arca Technology</p>
+    </div>
+  </footer>
+
+  <dialog class="project-dialog" data-dialog aria-labelledby="dialog-title">
+    <div class="dialog-shell">
+      <button class="dialog-close" type="button" data-close-dialog aria-label="Close project showcase">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></svg>
+      </button>
+      <div class="dialog-copy">
+        <p data-dialog-category></p>
+        <h2 id="dialog-title" data-dialog-title></h2>
+        <p data-dialog-description></p>
+        <a class="text-link" data-dialog-link target="_blank" rel="noopener noreferrer">View live site <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+      </div>
+      <div class="dialog-media">
+        <figure><img data-dialog-desktop alt="" width="1440" height="900"><figcaption>Desktop experience</figcaption></figure>
+        <figure class="mobile-frame"><img data-dialog-mobile alt="" width="390" height="844"><figcaption>Mobile experience</figcaption></figure>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>
